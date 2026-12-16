@@ -45,14 +45,14 @@ The creator previously verified Wi-Fi MIDI with Ableton Live. The new public pac
 
 | File | Size in bytes |
 | --- | ---: |
-| `ALICE_FIELD_1.0_FULL.zip` | 253,283,600 |
-| `ALICE_FIELD_GUIDE_EN.pdf` | 112,674 |
-| `ALICE_FIELD_GUIDE_RU.pdf` | 127,733 |
+| `ALICE_FIELD_1.0_FULL.zip` | 253,286,625 |
+| `ALICE_FIELD_GUIDE_EN.pdf` | 112,677 |
+| `ALICE_FIELD_GUIDE_RU.pdf` | 127,894 |
 | `ALICE_LINK_1.0_Windows_x64.zip` | 86,580 |
 | `ALICE_LINK_1.0_macOS_ARM64.zip` | 584,944 |
 | `SHA256SUMS.txt` | 467 |
 
-Use FULL for a clean installation on a compatible TrimUI Brick Pro. Back up existing saves first. Extract to the microSD root and keep `Apps/GRAIN_RIOT/` unchanged. Open **Apps → ALICE FIELD**. The instrument works offline. ALICE LINK is optional for wireless MIDI. The two guides cover pairing, MIDI routing and capture.
+Use FULL for a clean installation on a compatible TrimUI Brick Pro. Back up existing saves first. Extract to the microSD root and keep `Apps/ALICE_FIELD/` unchanged. Leave the previous installation beside the new folder. Start **Apps → ALICE FIELD**. The first launch copies missing settings, patches, projects, recipes and user samples without overwriting existing files. Exports stay in the old folder. The instrument works offline. ALICE LINK is optional for wireless MIDI. The two guides cover pairing, MIDI routing and capture.
 
 The package excludes commercial sound libraries and personal MIDI collections.
 
@@ -101,14 +101,14 @@ ALICE FIELD — портативный музыкальный инструмен
 
 | Файл | Размер в байтах |
 | --- | ---: |
-| `ALICE_FIELD_1.0_FULL.zip` | 253 283 600 |
-| `ALICE_FIELD_GUIDE_EN.pdf` | 112 674 |
-| `ALICE_FIELD_GUIDE_RU.pdf` | 127 733 |
+| `ALICE_FIELD_1.0_FULL.zip` | 253 286 625 |
+| `ALICE_FIELD_GUIDE_EN.pdf` | 112 677 |
+| `ALICE_FIELD_GUIDE_RU.pdf` | 127 894 |
 | `ALICE_LINK_1.0_Windows_x64.zip` | 86 580 |
 | `ALICE_LINK_1.0_macOS_ARM64.zip` | 584 944 |
 | `SHA256SUMS.txt` | 467 |
 
-Для чистой установки на TrimUI Brick Pro сохраните свои настройки и пресеты отдельно. Распакуйте FULL в корень microSD с совместимой прошивкой. Сохраните путь `Apps/GRAIN_RIOT/`. Откройте **Apps → ALICE FIELD**. Инструмент работает автономно. Для беспроводного MIDI установите ALICE LINK на компьютер. Сопряжение, выбор каналов и захват MIDI описаны в руководствах.
+Для чистой установки на TrimUI Brick Pro сохраните свои настройки и пресеты отдельно. Распакуйте FULL в корень microSD с совместимой прошивкой. Сохраните путь `Apps/ALICE_FIELD/`. Оставьте прежнюю папку рядом с новой. Откройте **Apps → ALICE FIELD**. При первом запуске скопируются недостающие настройки, пресеты, проекты, рецепты и пользовательские сэмплы. Существующие файлы сохранятся, экспорт останется в старой папке. Инструмент работает автономно. Для беспроводного MIDI установите ALICE LINK на компьютер. Сопряжение, выбор каналов и захват MIDI описаны в руководствах.
 
 В сборку не входят коммерческие звуковые библиотеки и личные MIDI-коллекции.
 
