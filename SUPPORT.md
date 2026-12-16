@@ -4,6 +4,12 @@
 
 ALICE FIELD is free. Donations are entirely voluntary and do not unlock any features.
 
+## DonationAlerts
+
+[Support ALICE FIELD via DonationAlerts](https://www.donationalerts.com/r/normativeme)
+
+Choose any amount on the official donation page.
+
 ## USDT — TRON (TRC20)
 
 **Network:** TRON / TRC20  
@@ -20,6 +26,8 @@ Use **USDT on the TRON (TRC20) network only**. The QR code contains the receivin
 ## Поддержать ALICE FIELD
 
 ALICE FIELD бесплатен. Поддержка исключительно добровольная и не открывает дополнительных функций.
+
+[Поддержать проект через DonationAlerts](https://www.donationalerts.com/r/normativeme) — выберите любую сумму на странице донатов.
 
 Для перевода используйте **USDT в сети TRON (TRC20)**. Сверьте адрес и сеть в кошельке перед отправкой. QR-код содержит только адрес получателя. Переводы могут быть необратимыми; возможна комиссия сети.
 
