@@ -1,6 +1,6 @@
 # ALICE FIELD
 
-**Rediscover the joy of making music.**
+**PLAY THE UNEXPECTED.**
 
 A free creative musical instrument by **UNBELIEVABLE & RODNOY**.
 
@@ -10,9 +10,13 @@ A free creative musical instrument by **UNBELIEVABLE & RODNOY**.
 
 ## English
 
-ALICE FIELD was born out of more than 20 years of making music and three years of creative block. It is designed to help musicians find their own ideas, explore sounds and enjoy improvisation again.
+ALICE FIELD is a portable musical instrument designed for creative exploration, expressive improvisation and sound discovery.
 
-ALICE FIELD does not make music instead of you. It helps you make your own music.
+Two analog sticks become a musical canvas. Explore melodies, harmonies, rhythms and evolving textures through intuitive controls, intelligent harmony and an advanced synthesis engine.
+
+Discover unexpected sounds, capture musical ideas and bring your performance into your favourite DAW via wireless MIDI.
+
+No subscriptions. No paywalls. Just music.
 
 ### Features
 
@@ -61,9 +65,13 @@ No mandatory accounts or subscriptions. Donations are optional. [Support ALICE F
 
 ## Русский
 
-ALICE FIELD появился после более чем 20 лет занятий музыкой и трёх лет творческого кризиса. Его цель — помочь музыкантам вновь находить собственные идеи, экспериментировать со звуком и получать удовольствие от импровизации.
+ALICE FIELD — портативный музыкальный инструмент для импровизации, звуковых экспериментов и поиска новых музыкальных идей.
 
-ALICE FIELD не пишет музыку вместо тебя. Он помогает тебе писать свою музыку.
+Два аналоговых стика превращаются в пространство для музыкального творчества. Создавай мелодии, гармонии, ритмы и живые звуковые текстуры благодаря интуитивному управлению, интеллектуальной гармонизации и мощному синтезатору.
+
+Открывай новые тембры, записывай музыкальные идеи и переноси своё исполнение в любимую DAW через беспроводной MIDI.
+
+Без подписок. Без платных функций. Только музыка.
 
 ### Возможности
 
