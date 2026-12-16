@@ -10,6 +10,12 @@ ALICE FIELD is free. Donations are entirely voluntary and do not unlock any feat
 
 Choose any amount on the official donation page.
 
+## Boosty
+
+[Support ALICE FIELD via Boosty](https://boosty.to/normative666/donate)
+
+Choose any amount on the creator's donation page.
+
 ## USDT — TRON (TRC20)
 
 **Network:** TRON / TRC20  
@@ -29,9 +35,9 @@ ALICE FIELD бесплатен. Поддержка исключительно д
 
 [Поддержать проект через DonationAlerts](https://www.donationalerts.com/r/normativeme) — выберите любую сумму на странице донатов.
 
-Для перевода используйте **USDT в сети TRON (TRC20)**. Сверьте адрес и сеть в кошельке перед отправкой. QR-код содержит только адрес получателя. Переводы могут быть необратимыми; возможна комиссия сети.
+[Поддержать проект через Boosty](https://boosty.to/normative666/donate) — разовый донат на любую сумму.
 
-Другие способы поддержки будут добавлены после их настройки.
+Для перевода используйте **USDT в сети TRON (TRC20)**. Сверьте адрес и сеть в кошельке перед отправкой. QR-код содержит только адрес получателя. Переводы могут быть необратимыми; возможна комиссия сети.
 
 ---
 
