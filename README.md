@@ -55,7 +55,7 @@ The Public Edition excludes commercial sound libraries and the creator's persona
 
 **UNBELIEVABLE** — Creator, Concept & Musical Direction.
 
-**RODNOY** — AI Development & Creative Engineering (ChatGPT & Codex).
+**RODNOY** — Development & Creative Engineering.
 
 No mandatory accounts or subscriptions. Donations are optional. [Support ALICE FIELD — FEED THE CAT 🐈‍⬛](SUPPORT.md).
 
@@ -98,7 +98,7 @@ FULL (659,10 МБ) предназначен для первой установк
 
 **UNBELIEVABLE** — автор идеи и музыкального направления.
 
-**RODNOY** — разработка и творческая инженерия при помощи ИИ (ChatGPT & Codex).
+**RODNOY** — разработка и творческая инженерия.
 
 Без обязательных аккаунтов и подписок. Донаты добровольны. [Поддержать ALICE FIELD — FEED THE CAT 🐈‍⬛](SUPPORT.md).
 
