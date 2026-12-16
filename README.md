@@ -20,6 +20,8 @@ No subscriptions. No paywalls. Just music.
 
 ### Features
 
+- First Play opens once on a fresh install. Try each lesson on the instrument with **A**. Press **B** on SYNTH to return to the card. Replay from **R3 → Help / First Play**.
+
 - Native real-time synthesizer with expressive dual-stick performance.
 - 14 Harmonic Duo modes: bass, melody, chords, arpeggios, counterpoint and complementary musical parts.
 - Intelligent harmony, voice leading, algorithmic Musical DNA and independent sound and performance randomization.
@@ -43,9 +45,9 @@ The creator previously verified Wi-Fi MIDI with Ableton Live. The new public pac
 
 | File | Size in bytes |
 | --- | ---: |
-| `ALICE_FIELD_1.0_FULL.zip` | 253,279,887 |
-| `ALICE_FIELD_GUIDE_EN.pdf` | 112,598 |
-| `ALICE_FIELD_GUIDE_RU.pdf` | 127,595 |
+| `ALICE_FIELD_1.0_FULL.zip` | 253,283,600 |
+| `ALICE_FIELD_GUIDE_EN.pdf` | 112,674 |
+| `ALICE_FIELD_GUIDE_RU.pdf` | 127,733 |
 | `ALICE_LINK_1.0_Windows_x64.zip` | 86,580 |
 | `ALICE_LINK_1.0_macOS_ARM64.zip` | 584,944 |
 | `SHA256SUMS.txt` | 467 |
@@ -74,6 +76,8 @@ ALICE FIELD — портативный музыкальный инструмен
 
 ### Возможности
 
+- При первой установке откроется интерактивный тур. Нажмите **A** для практики. На экране синтезатора **B** вернёт карточку. Повторный запуск через **R3 → Помощь / Первая игра**.
+
 - Автономный синтезатор с выразительным управлением двумя стиками.
 - 14 режимов Harmonic Duo: бас, мелодия, аккорды, арпеджио, контрапункт и согласованные музыкальные партии.
 - Гармоническая помощь, плавное голосоведение, алгоритмический Musical DNA и независимая рандомизация звука и исполнения.
@@ -97,9 +101,9 @@ ALICE FIELD — портативный музыкальный инструмен
 
 | Файл | Размер в байтах |
 | --- | ---: |
-| `ALICE_FIELD_1.0_FULL.zip` | 253 279 887 |
-| `ALICE_FIELD_GUIDE_EN.pdf` | 112 598 |
-| `ALICE_FIELD_GUIDE_RU.pdf` | 127 595 |
+| `ALICE_FIELD_1.0_FULL.zip` | 253 283 600 |
+| `ALICE_FIELD_GUIDE_EN.pdf` | 112 674 |
+| `ALICE_FIELD_GUIDE_RU.pdf` | 127 733 |
 | `ALICE_LINK_1.0_Windows_x64.zip` | 86 580 |
 | `ALICE_LINK_1.0_macOS_ARM64.zip` | 584 944 |
 | `SHA256SUMS.txt` | 467 |
