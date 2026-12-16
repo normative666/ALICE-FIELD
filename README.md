@@ -6,7 +6,7 @@ A free creative musical instrument by **UNBELIEVABLE & RODNOY**.
 
 [English](#english) · [Русский](#русский) · [Releases](https://github.com/normative666/ALICE-FIELD/releases) · [Support 🐈‍⬛](SUPPORT.md)
 
-> **1.0.0 — Release Candidate.** Release packages have been prepared; final hardware testing is pending. No public download has been published yet.
+> **v1.0.0** · [Releases](https://github.com/normative666/ALICE-FIELD/releases) · Free. Forever. For musicians.
 
 ## English
 
@@ -23,9 +23,9 @@ No subscriptions. No paywalls. Just music.
 - Native real-time synthesizer with expressive dual-stick performance.
 - 14 Harmonic Duo modes: bass, melody, chords, arpeggios, counterpoint and complementary musical parts.
 - Intelligent harmony, voice leading, algorithmic Musical DNA and independent sound and performance randomization.
-- 4,104 main sounds, 320 expansion patches, 2,280 core wavetables (54,720 frames), 1,587 WAV resources and 28 drum kits in the prepared Public Edition.
-- Universal Random with 19 contextual areas, Universe Random with five modes, 23 style profiles, FX Random Pro and Granular Random Pro with 11 modes.
-- Mutation Lab and Granular libraries with 512 newly synthesized samples each; separate randomization histories and global undo.
+- 1,495 selectable core synth and wavetable sounds, 12 expansion banks and 25 genre profiles.
+- 273 Sampler instruments, 224 Mutation Lab sources and 168 Granular sources. The full installation includes 1,120 WAV files across all engines, including drums.
+- Universal Random, Universe Random, FX Random Pro and Granular Random Pro.
 - Wireless MIDI via ALICE LINK, retrospective MIDI capture and offline musical performance.
 - English and Russian interfaces.
 
@@ -34,26 +34,25 @@ No subscriptions. No paywalls. Just music.
 | Component | Platform | Status |
 | --- | --- | --- |
 | ALICE FIELD | TrimUI Brick Pro, compatible firmware, ARM64 Linux / SDL2 | Built; clean hardware installation pending |
-| ALICE LINK | macOS 13+, Apple Silicon | Built and launched; CoreMIDI endpoints checked |
+| ALICE LINK | macOS 13+, Apple Silicon | Built, CoreMIDI endpoints checked |
 | ALICE LINK | Windows x64 | Cross-compiled; Windows 11 hardware test pending |
 
 The creator previously verified Wi-Fi MIDI with Ableton Live. The new public packages still require end-to-end testing. Windows uses WinMM and an existing virtual MIDI loopback port (such as loopMIDI); automatic creation of a Windows MIDI Services endpoint is not implemented. Windows 10 compatibility is not verified. Bluetooth MIDI is not supported on the tested Brick Pro firmware. The macOS application is ad-hoc signed, not Apple-notarized.
 
-### Downloads — planned release assets
+### Release files · v1.0.0
 
-The first public download will be provided through [GitHub Releases](https://github.com/normative666/ALICE-FIELD/releases) after verification.
+| File | Size in bytes |
+| --- | ---: |
+| `ALICE_FIELD_1.0_FULL.zip` | 253,279,887 |
+| `ALICE_FIELD_GUIDE_EN.pdf` | 112,598 |
+| `ALICE_FIELD_GUIDE_RU.pdf` | 127,595 |
+| `ALICE_LINK_1.0_Windows_x64.zip` | 86,580 |
+| `ALICE_LINK_1.0_macOS_ARM64.zip` | 584,944 |
+| `SHA256SUMS.txt` | 467 |
 
-| File | Purpose |
-| --- | --- |
-| `ALICE_FIELD_1.0_FULL.zip` | First installation on a compatible Brick Pro microSD (659.10 MB) |
-| `ALICE_FIELD_1.0_UPDATE.zip` | Update from the compatible previous full Public Edition (476.17 MB) |
-| `ALICE_LINK_1.0_Windows_x64.zip` | Portable Windows MIDI companion |
-| `ALICE_LINK_1.0_macOS_ARM64.zip` | macOS MIDI companion |
-| `ALICE_FIELD_GUIDE_EN.pdf` | English user guide |
-| `ALICE_FIELD_GUIDE_RU.pdf` | Russian user guide |
-| `SHA256SUMS.txt` | File integrity checks |
+Use FULL for a clean installation on a compatible TrimUI Brick Pro. Back up existing saves first. Extract to the microSD root and keep `Apps/GRAIN_RIOT/` unchanged. Open **Apps → ALICE FIELD**. The instrument works offline. ALICE LINK is optional for wireless MIDI. The two guides cover pairing, MIDI routing and capture.
 
-The Public Edition excludes commercial sound libraries and the creator's personal MIDI collection. Source-code licensing, redistribution terms and rights to historical Mutation Lab components (including the Virtual Riot Variant adaptation) remain to be confirmed before public distribution.
+The package excludes commercial sound libraries and personal MIDI collections.
 
 ### Support and credits
 
@@ -78,9 +77,9 @@ ALICE FIELD — портативный музыкальный инструмен
 - Автономный синтезатор с выразительным управлением двумя стиками.
 - 14 режимов Harmonic Duo: бас, мелодия, аккорды, арпеджио, контрапункт и согласованные музыкальные партии.
 - Гармоническая помощь, плавное голосоведение, алгоритмический Musical DNA и независимая рандомизация звука и исполнения.
-- 4 104 основных тембра, 320 тембров расширений, 2 280 основных wavetable (54 720 кадров), 1 587 WAV-ресурсов и 28 наборов ударных в подготовленной Public Edition.
-- Universal Random: 19 контекстных областей, Universe Random: пять режимов, 23 стилевых профиля, FX Random Pro и Granular Random Pro с 11 режимами.
-- По 512 новых синтезированных сэмплов для Mutation Lab и Granular, раздельные истории рандомизации и глобальная отмена.
+- 1 495 доступных основных тембров синтезатора и волновых таблиц, 12 банков расширений и 25 жанровых профилей.
+- 273 инструмента Sampler, 224 исходника Mutation Lab и 168 источников Granular. В полной установке 1 120 WAV-файлов для всех движков, включая ударные.
+- Universal Random, Universe Random, FX Random Pro и Granular Random Pro.
 - Беспроводной MIDI через ALICE LINK, ретроспективное сохранение MIDI и автономная игра без интернета.
 - Английский и русский языки интерфейса.
 
@@ -89,18 +88,25 @@ ALICE FIELD — портативный музыкальный инструмен
 | Компонент | Платформа | Статус |
 | --- | --- | --- |
 | ALICE FIELD | TrimUI Brick Pro, совместимая прошивка, ARM64 Linux / SDL2 | Собрано, требуется чистая установка на приставке |
-| ALICE LINK | macOS 13+, Apple Silicon | Собрано и запущено, порты CoreMIDI проверены |
+| ALICE LINK | macOS 13+, Apple Silicon | Собрано, порты CoreMIDI проверены |
 | ALICE LINK | Windows x64 | Кросс-компиляция выполнена, требуется тест на Windows 11 |
 
 Работа Wi-Fi MIDI в Ableton Live была подтверждена автором на предыдущей версии. Новые публичные сборки требуют сквозной проверки. Windows использует WinMM и существующий виртуальный MIDI-порт (например, loopMIDI). Автоматическое создание порта через Windows MIDI Services не реализовано. Windows 10 не проверена. Bluetooth MIDI недоступен на протестированной прошивке Brick Pro. Приложение macOS имеет подпись ad-hoc, без нотарификации Apple.
 
-### Загрузка
+### Файлы релиза · v1.0.0
 
-Версия 1.0.0 подготовлена в статусе Release Candidate. После проверки комплект из семи файлов, перечисленных выше, будет доступен в разделе [Releases](https://github.com/normative666/ALICE-FIELD/releases). Публичная загрузка пока недоступна.
+| Файл | Размер в байтах |
+| --- | ---: |
+| `ALICE_FIELD_1.0_FULL.zip` | 253 279 887 |
+| `ALICE_FIELD_GUIDE_EN.pdf` | 112 598 |
+| `ALICE_FIELD_GUIDE_RU.pdf` | 127 595 |
+| `ALICE_LINK_1.0_Windows_x64.zip` | 86 580 |
+| `ALICE_LINK_1.0_macOS_ARM64.zip` | 584 944 |
+| `SHA256SUMS.txt` | 467 |
 
-FULL (659,10 МБ) предназначен для первой установки на карту с совместимой системной прошивкой. UPDATE (476,17 МБ) — для обновления совместимой предыдущей полной Public Edition.
+Для чистой установки на TrimUI Brick Pro сохраните свои настройки и пресеты отдельно. Распакуйте FULL в корень microSD с совместимой прошивкой. Сохраните путь `Apps/GRAIN_RIOT/`. Откройте **Apps → ALICE FIELD**. Инструмент работает автономно. Для беспроводного MIDI установите ALICE LINK на компьютер. Сопряжение, выбор каналов и захват MIDI описаны в руководствах.
 
-Из Public Edition исключены коммерческие звуковые библиотеки и личная MIDI-коллекция автора. До публичного выпуска необходимо подтвердить условия распространения, лицензирования исходников и права на исторические компоненты Mutation Lab, включая адаптацию Virtual Riot Variant.
+В сборку не входят коммерческие звуковые библиотеки и личные MIDI-коллекции.
 
 ### Авторы и поддержка
 
