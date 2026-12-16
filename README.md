@@ -6,6 +6,8 @@ A free creative musical instrument by **UNBELIEVABLE**.
 
 [English](#english) · [Русский](#русский) · [Releases](https://github.com/normative666/ALICE-FIELD/releases)
 
+> **10.0 — Release Candidate.** Release packages have been prepared; final hardware testing is pending. No public download has been published yet.
+
 ## English
 
 ALICE FIELD was born out of more than 20 years of making music and three years of creative block. It is designed to help musicians find their own ideas, explore sounds and enjoy improvisation again.
@@ -14,24 +16,44 @@ ALICE FIELD does not make music instead of you. It helps you make your own music
 
 ### Features
 
-- Native synthesizer with expressive dual-stick performance.
-- Harmonic Duo: bass, melody, chords, arpeggios and complementary musical parts.
-- Intelligent harmony, voice leading and independent sound and performance randomization.
-- Wireless MIDI via ALICE LINK for macOS, tested by the creator with Ableton Live.
-- Retrospective MIDI capture and offline musical performance.
+- Native real-time synthesizer with expressive dual-stick performance.
+- 14 Harmonic Duo modes: bass, melody, chords, arpeggios, counterpoint and complementary musical parts.
+- Intelligent harmony, voice leading, algorithmic Musical DNA and independent sound and performance randomization.
+- 128 factory sounds and six original synthetic kicks in the prepared Public Edition.
+- Wireless MIDI via ALICE LINK, retrospective MIDI capture and offline musical performance.
+- English and Russian interfaces.
 
-### Platforms and release status
+### Platforms
 
-- TrimUI Brick Pro — instrument.
-- macOS (Apple Silicon) — ALICE LINK MIDI companion.
+| Component | Platform | Status |
+| --- | --- | --- |
+| ALICE FIELD | TrimUI Brick Pro, compatible firmware, ARM64 Linux / SDL2 | Built; clean hardware installation pending |
+| ALICE LINK | macOS 13+, Apple Silicon | Built and launched; CoreMIDI endpoints checked |
+| ALICE LINK | Windows x64 | Cross-compiled; Windows 11 hardware test pending |
 
-Version 10.0 is in preparation. The first public download will be provided through [GitHub Releases](https://github.com/normative666/ALICE-FIELD/releases) after verification. English and Russian interfaces are planned for this release. Additional desktop platforms are not yet confirmed.
+The creator previously verified Wi-Fi MIDI with Ableton Live. The new public packages still require end-to-end testing. Windows uses WinMM and an existing virtual MIDI loopback port (such as loopMIDI); automatic creation of a Windows MIDI Services endpoint is not implemented. Windows 10 compatibility is not verified. Bluetooth MIDI is not supported on the tested Brick Pro firmware. The macOS application is ad-hoc signed, not Apple-notarized.
+
+### Downloads — planned release assets
+
+The first public download will be provided through [GitHub Releases](https://github.com/normative666/ALICE-FIELD/releases) after verification.
+
+| File | Purpose |
+| --- | --- |
+| `ALICE_FIELD_10.0_FULL.zip` | First installation on a compatible Brick Pro microSD |
+| `ALICE_FIELD_10.0_UPDATE.zip` | Update an existing installation |
+| `ALICE_LINK_10.0_Windows_x64.zip` | Portable Windows MIDI companion |
+| `ALICE_LINK_10.0_macOS_ARM64.zip` | macOS MIDI companion |
+| `ALICE_FIELD_GUIDE_EN.pdf` | English user guide |
+| `ALICE_FIELD_GUIDE_RU.pdf` | Russian user guide |
+| `SHA256SUMS.txt` | File integrity checks |
+
+The Public Edition excludes commercial sound libraries and the creator's personal MIDI collection. Source-code licensing and redistribution terms remain to be finalized before public distribution.
 
 ### Support and credits
 
 Created by **UNBELIEVABLE** — concept, musical direction and product design. AI-assisted development with OpenAI ChatGPT and Codex.
 
-The instrument is intended to be free for musicians. Donations will be optional; an official support link will be added when available. Redistribution and source-code licensing terms will be established before publication.
+No mandatory accounts or subscriptions. Donations are optional; an official support link will be added when available.
 
 ## Русский
 
@@ -42,23 +64,35 @@ ALICE FIELD не пишет музыку вместо тебя. Он помог�
 ### Возможности
 
 - Автономный синтезатор с выразительным управлением двумя стиками.
-- Harmonic Duo: бас, мелодия, аккорды, арпеджио и согласованные музыкальные партии.
-- Гармоническая помощь, плавное голосоведение и независимая рандомизация звука и исполнения.
-- Беспроводной MIDI через ALICE LINK для macOS, проверенный создателем в Ableton Live.
-- Ретроспективное сохранение MIDI и автономная игра без интернета.
+- 14 режимов Harmonic Duo: бас, мелодия, аккорды, арпеджио, контрапункт и согласованные музыкальные партии.
+- Гармоническая помощь, плавное голосоведение, алгоритмический Musical DNA и независимая рандомизация звука и исполнения.
+- 128 фабричных тембров и шесть оригинальных синтетических бочек в подготовленной Public Edition.
+- Беспроводной MIDI через ALICE LINK, ретроспективное сохранение MIDI и автономная игра без интернета.
+- Английский и русский языки интерфейса.
 
-### Платформы и статус релиза
+### Платформы и статус
 
-- TrimUI Brick Pro — музыкальный инструмент.
-- macOS (Apple Silicon) — приложение ALICE LINK.
+| Компонент | Платформа | Статус |
+| --- | --- | --- |
+| ALICE FIELD | TrimUI Brick Pro, совместимая прошивка, ARM64 Linux / SDL2 | Собрано, требуется чистая установка на приставке |
+| ALICE LINK | macOS 13+, Apple Silicon | Собрано и запущено, порты CoreMIDI проверены |
+| ALICE LINK | Windows x64 | Кросс-компиляция выполнена, требуется тест на Windows 11 |
 
-Версия 10.0 готовится к выпуску. Первая публичная сборка появится в разделе [Releases](https://github.com/normative666/ALICE-FIELD/releases) после проверки. Английский и русский языки запланированы для этой версии. Другие настольные платформы пока не подтверждены.
+Работа Wi-Fi MIDI в Ableton Live была подтверждена автором на предыдущей версии. Новые публичные сборки требуют сквозной проверки. Windows использует WinMM и существующий виртуальный MIDI-порт (например, loopMIDI). Автоматическое создание порта через Windows MIDI Services не реализовано. Windows 10 не проверена. Bluetooth MIDI недоступен на протестированной прошивке Brick Pro. Приложение macOS имеет подпись ad-hoc, без нотарификации Apple.
+
+### Загрузка
+
+Версия 10.0 подготовлена в статусе Release Candidate. После проверки комплект из семи файлов, перечисленных выше, будет доступен в разделе [Releases](https://github.com/normative666/ALICE-FIELD/releases). Публичная загрузка пока недоступна.
+
+FULL предназначен для первой установки на карту с совместимой системной прошивкой. UPDATE — для обновления существующей установки.
+
+Из Public Edition исключены коммерческие звуковые библиотеки и личная MIDI-коллекция автора. Условия распространения и лицензирования исходников будут определены до публичного выпуска.
 
 ### Авторы и поддержка
 
 **UNBELIEVABLE** — автор идеи, музыкального направления и дизайна продукта. Разработка при помощи OpenAI ChatGPT и Codex.
 
-Инструмент предназначен для бесплатного использования музыкантами. Донаты будут добровольными; официальная ссылка появится позднее. Условия распространения и лицензирования исходников будут определены до публикации.
+Без обязательных аккаунтов и подписок. Донаты добровольны; официальная ссылка появится позднее.
 
 ---
 
