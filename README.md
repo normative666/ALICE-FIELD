@@ -4,7 +4,7 @@
 
 A free creative musical instrument by **UNBELIEVABLE**.
 
-[English](#english) · [Русский](#русский) · [Releases](https://github.com/normative666/ALICE-FIELD/releases)
+[English](#english) · [Русский](#русский) · [Releases](https://github.com/normative666/ALICE-FIELD/releases) · [Support 🐈‍⬛](SUPPORT.md)
 
 > **10.0 — Release Candidate.** Release packages have been prepared; final hardware testing is pending. No public download has been published yet.
 
@@ -53,7 +53,7 @@ The Public Edition excludes commercial sound libraries and the creator's persona
 
 Created by **UNBELIEVABLE** — concept, musical direction and product design. AI-assisted development with OpenAI ChatGPT and Codex.
 
-No mandatory accounts or subscriptions. Donations are optional; an official support link will be added when available.
+No mandatory accounts or subscriptions. Donations are optional. [Support ALICE FIELD — FEED THE CAT 🐈‍⬛](SUPPORT.md).
 
 ## Русский
 
@@ -92,7 +92,7 @@ FULL предназначен для первой установки на кар
 
 **UNBELIEVABLE** — автор идеи, музыкального направления и дизайна продукта. Разработка при помощи OpenAI ChatGPT и Codex.
 
-Без обязательных аккаунтов и подписок. Донаты добровольны; официальная ссылка появится позднее.
+Без обязательных аккаунтов и подписок. Донаты добровольны. [Поддержать ALICE FIELD — FEED THE CAT 🐈‍⬛](SUPPORT.md).
 
 ---
 
