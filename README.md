@@ -1,125 +1,127 @@
-# ALICE FIELD
+<p align="center">
+  <img src="https://raw.githubusercontent.com/normative666/ALICE-FIELD/main/assets/alice-field.png" width="104" height="104" alt="ALICE FIELD">
+</p>
 
-**PLAY THE UNEXPECTED.**
+<h1 align="center">ALICE FIELD 1.0</h1>
+<h2 align="center">PLAY THE UNEXPECTED.</h2>
 
-A free creative musical instrument by **UNBELIEVABLE & RODNOY**.
+<p align="center"><em>Two sticks. A world of sound.</em></p>
 
-[English](#english) · [Русский](#русский) · [Releases](https://github.com/normative666/ALICE-FIELD/releases) · [Support 🐈‍⬛](SUPPORT.md)
-
-> **v1.0.0** · [Download / Скачать](https://github.com/normative666/ALICE-FIELD/releases/tag/v1.0.0) · Free. Forever. For musicians.
-
-## English
-
-ALICE FIELD is a portable musical instrument designed for creative exploration, expressive improvisation and sound discovery.
-
-Two analog sticks become a musical canvas. Explore melodies, harmonies, rhythms and evolving textures through intuitive controls, intelligent harmony and an advanced synthesis engine.
-
-Discover unexpected sounds, capture musical ideas and bring your performance into your favourite DAW via wireless MIDI.
-
-No subscriptions. No paywalls. Just music.
-
-### Features
-
-- First Play opens once on a fresh install. Try each lesson on the instrument with **A**. Press **B** on SYNTH to return to the card. Replay from **R3 → Help / First Play**.
-
-- Native real-time synthesizer with expressive dual-stick performance.
-- 14 Harmonic Duo modes: bass, melody, chords, arpeggios, counterpoint and complementary musical parts.
-- Intelligent harmony, voice leading, algorithmic Musical DNA and independent sound and performance randomization.
-- 1,495 selectable core synth and wavetable sounds, 12 expansion banks and 25 genre profiles.
-- 273 Sampler instruments, 224 Mutation Lab sources and 168 Granular sources. The full installation includes 1,120 WAV files across all engines, including drums.
-- Universal Random, Universe Random, FX Random Pro and Granular Random Pro.
-- Wireless MIDI via ALICE LINK, retrospective MIDI capture and offline musical performance.
-- English and Russian interfaces.
-
-### Platforms
-
-| Component | Platform | Status |
-| --- | --- | --- |
-| ALICE FIELD | TrimUI Brick Pro, compatible firmware, ARM64 Linux / SDL2 | Final build tested by the creator |
-| ALICE LINK | macOS 13+, Apple Silicon | Built, CoreMIDI endpoints checked |
-| ALICE LINK | Windows x64 | Cross-compiled; Windows 11 hardware test pending |
-
-The creator previously verified Wi-Fi MIDI with Ableton Live. Windows uses WinMM and an existing virtual MIDI loopback port (such as loopMIDI); automatic creation of a Windows MIDI Services endpoint is not implemented. Windows 10 compatibility is not verified. Bluetooth MIDI is not supported on the tested Brick Pro firmware. The macOS application is ad-hoc signed, not Apple-notarized.
-
-### Release files · v1.0.0
-
-| File | Size in bytes |
-| --- | ---: |
-| `ALICE_FIELD_1.0_FULL.zip` | 253,286,625 |
-| `ALICE_FIELD_GUIDE_EN.pdf` | 112,677 |
-| `ALICE_FIELD_GUIDE_RU.pdf` | 127,894 |
-| `ALICE_LINK_1.0_Windows_x64.zip` | 86,580 |
-| `ALICE_LINK_1.0_macOS_ARM64.zip` | 584,944 |
-| `SHA256SUMS.txt` | 467 |
-
-Use FULL for a clean installation on a compatible TrimUI Brick Pro. Back up existing saves first. Extract to the microSD root and keep `Apps/ALICE_FIELD/` unchanged. Leave the previous installation beside the new folder. Start **Apps → ALICE FIELD**. The first launch copies missing settings, patches, projects, recipes and user samples without overwriting existing files. Exports stay in the old folder. The instrument works offline. ALICE LINK is optional for wireless MIDI. The two guides cover pairing, MIDI routing and capture.
-
-The package excludes commercial sound libraries and personal MIDI collections.
-
-### Support and credits
-
-**UNBELIEVABLE** — Creator, Concept & Musical Direction.
-
-**RODNOY** — Development & Creative Engineering.
-
-No mandatory accounts or subscriptions. Donations are optional. [Support ALICE FIELD — FEED THE CAT 🐈‍⬛](SUPPORT.md).
-
-## Русский
-
-ALICE FIELD — портативный музыкальный инструмент для импровизации, звуковых экспериментов и поиска новых музыкальных идей.
-
-Два аналоговых стика превращаются в пространство для музыкального творчества. Создавай мелодии, гармонии, ритмы и живые звуковые текстуры благодаря интуитивному управлению, интеллектуальной гармонизации и мощному синтезатору.
-
-Открывай новые тембры, записывай музыкальные идеи и переноси своё исполнение в любимую DAW через беспроводной MIDI.
-
-Без подписок. Без платных функций. Только музыка.
-
-### Возможности
-
-- При первой установке откроется интерактивный тур. Нажмите **A** для практики. На экране синтезатора **B** вернёт карточку. Повторный запуск через **R3 → Помощь / Первая игра**.
-
-- Автономный синтезатор с выразительным управлением двумя стиками.
-- 14 режимов Harmonic Duo: бас, мелодия, аккорды, арпеджио, контрапункт и согласованные музыкальные партии.
-- Гармоническая помощь, плавное голосоведение, алгоритмический Musical DNA и независимая рандомизация звука и исполнения.
-- 1 495 доступных основных тембров синтезатора и волновых таблиц, 12 банков расширений и 25 жанровых профилей.
-- 273 инструмента Sampler, 224 исходника Mutation Lab и 168 источников Granular. В полной установке 1 120 WAV-файлов для всех движков, включая ударные.
-- Universal Random, Universe Random, FX Random Pro и Granular Random Pro.
-- Беспроводной MIDI через ALICE LINK, ретроспективное сохранение MIDI и автономная игра без интернета.
-- Английский и русский языки интерфейса.
-
-### Платформы и статус
-
-| Компонент | Платформа | Статус |
-| --- | --- | --- |
-| ALICE FIELD | TrimUI Brick Pro, совместимая прошивка, ARM64 Linux / SDL2 | Финальная сборка проверена автором |
-| ALICE LINK | macOS 13+, Apple Silicon | Собрано, порты CoreMIDI проверены |
-| ALICE LINK | Windows x64 | Кросс-компиляция выполнена, требуется тест на Windows 11 |
-
-Работа Wi-Fi MIDI в Ableton Live была подтверждена автором на предыдущей версии. Windows использует WinMM и существующий виртуальный MIDI-порт (например, loopMIDI). Автоматическое создание порта через Windows MIDI Services не реализовано. Windows 10 не проверена. Bluetooth MIDI недоступен на протестированной прошивке Brick Pro. Приложение macOS имеет подпись ad-hoc, без нотарификации Apple.
-
-### Файлы релиза · v1.0.0
-
-| Файл | Размер в байтах |
-| --- | ---: |
-| `ALICE_FIELD_1.0_FULL.zip` | 253 286 625 |
-| `ALICE_FIELD_GUIDE_EN.pdf` | 112 677 |
-| `ALICE_FIELD_GUIDE_RU.pdf` | 127 894 |
-| `ALICE_LINK_1.0_Windows_x64.zip` | 86 580 |
-| `ALICE_LINK_1.0_macOS_ARM64.zip` | 584 944 |
-| `SHA256SUMS.txt` | 467 |
-
-Для чистой установки на TrimUI Brick Pro сохраните свои настройки и пресеты отдельно. Распакуйте FULL в корень microSD с совместимой прошивкой. Сохраните путь `Apps/ALICE_FIELD/`. Оставьте прежнюю папку рядом с новой. Откройте **Apps → ALICE FIELD**. При первом запуске скопируются недостающие настройки, пресеты, проекты, рецепты и пользовательские сэмплы. Существующие файлы сохранятся, экспорт останется в старой папке. Инструмент работает автономно. Для беспроводного MIDI установите ALICE LINK на компьютер. Сопряжение, выбор каналов и захват MIDI описаны в руководствах.
-
-В сборку не входят коммерческие звуковые библиотеки и личные MIDI-коллекции.
-
-### Авторы и поддержка
-
-**UNBELIEVABLE** — автор идеи и музыкального направления.
-
-**RODNOY** — разработка и творческая инженерия.
-
-Без обязательных аккаунтов и подписок. Донаты добровольны. [Поддержать ALICE FIELD — FEED THE CAT 🐈‍⬛](SUPPORT.md).
+<p align="center">
+  <strong><a href="https://github.com/normative666/ALICE-FIELD/releases/download/v1.0.0/ALICE_FIELD_1.0_FULL.zip">Download for TrimUI Brick Pro · Скачать FULL</a></strong><br>
+  <a href="https://github.com/normative666/ALICE-FIELD/releases/download/v1.0.0/ALICE_FIELD_GUIDE_EN.pdf">English guide</a> · <a href="https://github.com/normative666/ALICE-FIELD/releases/download/v1.0.0/ALICE_FIELD_GUIDE_RU.pdf">Руководство на русском</a>
+</p>
 
 ---
 
-**Free. Forever. For musicians.**
+### English
+
+ALICE FIELD transforms your TrimUI Brick Pro into an expressive, portable musical instrument.
+
+Forget the piano roll. Explore harmonies, discover unexpected melodies, create evolving textures and experiment with sound — wherever inspiration finds you.
+
+Play intuitively. Discover new sounds. Capture your ideas. Bring your performance into your favourite DAW.
+
+### Features
+
+- Dual-stick musical performance
+- 14 HARMONIC DUO modes
+- 1,495 selectable synth and wavetable sounds
+- 12 expansion banks
+- 25 genre profiles
+- Intelligent harmony and melodic improvisation
+- Independent SOUND RANDOM, PLAY RANDOM and FX RANDOM
+- Wavetable synthesis and sound design
+- MUTATION LAB and GRANULAR synthesis
+- Sampler and drum engine
+- Gesture recording and MIDI capture
+- Wireless MIDI via ALICE LINK
+- 12 interactive FIRST PLAY lessons
+- Standalone offline performance
+
+**No subscriptions. No paywalls. Just music.**
+
+---
+
+### Русский
+
+ALICE FIELD превращает TrimUI Brick Pro в портативный музыкальный инструмент для живой игры, импровизации и саунд-дизайна.
+
+Забудь о Piano Roll. Исследуй гармонии, находи неожиданные мелодии, создавай сложные звуковые текстуры и экспериментируй со звуком в любом месте.
+
+Играй интуитивно, открывай новые тембры, записывай идеи и переноси своё исполнение в любимую DAW.
+
+### Возможности
+
+- Выразительная игра двумя стиками
+- 14 режимов HARMONIC DUO
+- 1 495 тембров синтезатора и wavetable
+- 12 дополнительных звуковых банков
+- 25 музыкальных стилей
+- Интеллектуальная гармонизация и импровизация
+- Независимая рандомизация звука, исполнения и эффектов
+- Wavetable-синтез и саунд-дизайн
+- MUTATION LAB и гранулярный синтез
+- Сэмплер и драм-машина
+- Запись движений стиков и MIDI
+- Беспроводной MIDI через ALICE LINK
+- 12 интерактивных уроков FIRST PLAY
+- Автономная работа без интернета
+
+**Без подписок. Без платных функций. Только музыка.**
+
+---
+
+### DOWNLOAD / СКАЧАТЬ
+
+| v1.0.0 | Platform / Платформа | Size / Размер |
+| --- | --- | ---: |
+| [**ALICE FIELD** · FULL](https://github.com/normative666/ALICE-FIELD/releases/download/v1.0.0/ALICE_FIELD_1.0_FULL.zip) | TrimUI Brick Pro | 253.29 MB |
+| [**ALICE LINK** · macOS](https://github.com/normative666/ALICE-FIELD/releases/download/v1.0.0/ALICE_LINK_1.0_macOS_ARM64.zip) | Apple Silicon · ARM64 | 584.94 KB |
+| [**ALICE LINK** · Windows](https://github.com/normative666/ALICE-FIELD/releases/download/v1.0.0/ALICE_LINK_1.0_Windows_x64.zip) | Windows x64 | 86.58 KB |
+| [User Guide · English](https://github.com/normative666/ALICE-FIELD/releases/download/v1.0.0/ALICE_FIELD_GUIDE_EN.pdf) | PDF | 112.68 KB |
+| [Руководство · Русский](https://github.com/normative666/ALICE-FIELD/releases/download/v1.0.0/ALICE_FIELD_GUIDE_RU.pdf) | PDF | 127.89 KB |
+
+[SHA256 checksums / Контрольные суммы](https://github.com/normative666/ALICE-FIELD/releases/download/v1.0.0/SHA256SUMS.txt)
+
+### QUICK START
+
+| | English | Русский |
+| --- | --- | --- |
+| 1 | [Download FULL](https://github.com/normative666/ALICE-FIELD/releases/download/v1.0.0/ALICE_FIELD_1.0_FULL.zip) for TrimUI Brick Pro. | [Скачай FULL](https://github.com/normative666/ALICE-FIELD/releases/download/v1.0.0/ALICE_FIELD_1.0_FULL.zip) для TrimUI Brick Pro. |
+| 2 | Back up your saves, presets and samples. | Сделай резервную копию сохранений, пресетов и сэмплов. |
+| 3 | Extract the ZIP to the root of your microSD card. Check for `Apps/ALICE_FIELD/`. | Распакуй ZIP в корень microSD. Проверь путь `Apps/ALICE_FIELD/`. |
+| 4 | Insert the card and open **Apps → ALICE FIELD**. | Вставь карту и открой **Apps → ALICE FIELD**. |
+| 5 | Play through the 12 interactive **FIRST PLAY** lessons. | Пройди 12 интерактивных уроков **FIRST PLAY**. |
+
+#### ALICE LINK → DAW
+
+**English** · Connect your Brick Pro and computer to the same Wi-Fi network. On SYNTH, hold **Y**, tap **↑**, release **Y**, then press **L1**. Set **Output** to **HYBRID** to hear both the Brick and your DAW, or **MIDI ONLY** to hear just the DAW.
+
+Open ALICE LINK on your computer and click **Connect**. Check the four-digit code, then choose **Pair Computer** on the Brick and press **A**. In your DAW, select the MIDI input below, load an instrument and enable monitoring on its track.
+
+**Русский** · Подключи Brick Pro и компьютер к одной сети Wi-Fi. На экране синтезатора зажми **Y**, нажми **↑**, отпусти **Y** и нажми **L1**. Выбери **HYBRID**, чтобы слышать приставку и DAW одновременно, или **MIDI ONLY**, чтобы звучал только инструмент в DAW.
+
+Открой ALICE LINK на компьютере и нажми **«Подключить»**. Сверь четырёхзначный код, выбери сопряжение на приставке и нажми **A**. В DAW выбери MIDI-вход для своей системы, загрузи инструмент на дорожку и включи мониторинг.
+
+> **macOS 13+ · Apple Silicon**  
+> Select **ALICE FIELD** as the MIDI input. The app is ad-hoc signed and has not been notarized by Apple.  
+> Выбери MIDI-вход **ALICE FIELD**. У приложения подпись ad-hoc, без нотарификации Apple.
+>
+> **Windows x64**  
+> Select an existing virtual MIDI port, such as loopMIDI, as the ALICE LINK output and the DAW input. ALICE LINK uses WinMM and does not create a port automatically.  
+> Выбери один и тот же виртуальный MIDI-порт, например loopMIDI, на выходе ALICE LINK и на входе DAW. ALICE LINK работает через WinMM и сам порт не создаёт.
+
+---
+
+### FEED THE CAT 🐈‍⬛
+
+Support independent music software.
+
+[Boosty](https://boosty.to/normative666/donate) · [DonationAlerts](https://www.donationalerts.com/r/normativeme) · [USDT и дополнительные способы поддержки](https://github.com/normative666/ALICE-FIELD/blob/main/SUPPORT.md)
+
+### CREDITS
+
+**UNBELIEVABLE & RODNOY**
+
+*Free. Forever. For musicians.*
