@@ -6,7 +6,7 @@ A free creative musical instrument by **UNBELIEVABLE & RODNOY**.
 
 [English](#english) · [Русский](#русский) · [Releases](https://github.com/normative666/ALICE-FIELD/releases) · [Support 🐈‍⬛](SUPPORT.md)
 
-> **v1.0.0** · [Releases](https://github.com/normative666/ALICE-FIELD/releases) · Free. Forever. For musicians.
+> **v1.0.0** · [Download / Скачать](https://github.com/normative666/ALICE-FIELD/releases/tag/v1.0.0) · Free. Forever. For musicians.
 
 ## English
 
@@ -35,11 +35,11 @@ No subscriptions. No paywalls. Just music.
 
 | Component | Platform | Status |
 | --- | --- | --- |
-| ALICE FIELD | TrimUI Brick Pro, compatible firmware, ARM64 Linux / SDL2 | Built; clean hardware installation pending |
+| ALICE FIELD | TrimUI Brick Pro, compatible firmware, ARM64 Linux / SDL2 | Final build tested by the creator |
 | ALICE LINK | macOS 13+, Apple Silicon | Built, CoreMIDI endpoints checked |
 | ALICE LINK | Windows x64 | Cross-compiled; Windows 11 hardware test pending |
 
-The creator previously verified Wi-Fi MIDI with Ableton Live. The new public packages still require end-to-end testing. Windows uses WinMM and an existing virtual MIDI loopback port (such as loopMIDI); automatic creation of a Windows MIDI Services endpoint is not implemented. Windows 10 compatibility is not verified. Bluetooth MIDI is not supported on the tested Brick Pro firmware. The macOS application is ad-hoc signed, not Apple-notarized.
+The creator previously verified Wi-Fi MIDI with Ableton Live. Windows uses WinMM and an existing virtual MIDI loopback port (such as loopMIDI); automatic creation of a Windows MIDI Services endpoint is not implemented. Windows 10 compatibility is not verified. Bluetooth MIDI is not supported on the tested Brick Pro firmware. The macOS application is ad-hoc signed, not Apple-notarized.
 
 ### Release files · v1.0.0
 
@@ -91,11 +91,11 @@ ALICE FIELD — портативный музыкальный инструмен
 
 | Компонент | Платформа | Статус |
 | --- | --- | --- |
-| ALICE FIELD | TrimUI Brick Pro, совместимая прошивка, ARM64 Linux / SDL2 | Собрано, требуется чистая установка на приставке |
+| ALICE FIELD | TrimUI Brick Pro, совместимая прошивка, ARM64 Linux / SDL2 | Финальная сборка проверена автором |
 | ALICE LINK | macOS 13+, Apple Silicon | Собрано, порты CoreMIDI проверены |
 | ALICE LINK | Windows x64 | Кросс-компиляция выполнена, требуется тест на Windows 11 |
 
-Работа Wi-Fi MIDI в Ableton Live была подтверждена автором на предыдущей версии. Новые публичные сборки требуют сквозной проверки. Windows использует WinMM и существующий виртуальный MIDI-порт (например, loopMIDI). Автоматическое создание порта через Windows MIDI Services не реализовано. Windows 10 не проверена. Bluetooth MIDI недоступен на протестированной прошивке Brick Pro. Приложение macOS имеет подпись ad-hoc, без нотарификации Apple.
+Работа Wi-Fi MIDI в Ableton Live была подтверждена автором на предыдущей версии. Windows использует WinMM и существующий виртуальный MIDI-порт (например, loopMIDI). Автоматическое создание порта через Windows MIDI Services не реализовано. Windows 10 не проверена. Bluetooth MIDI недоступен на протестированной прошивке Brick Pro. Приложение macOS имеет подпись ad-hoc, без нотарификации Apple.
 
 ### Файлы релиза · v1.0.0
 
