@@ -2,11 +2,11 @@
 
 **Rediscover the joy of making music.**
 
-A free creative musical instrument by **UNBELIEVABLE**.
+A free creative musical instrument by **UNBELIEVABLE & RODNOY**.
 
 [English](#english) · [Русский](#русский) · [Releases](https://github.com/normative666/ALICE-FIELD/releases) · [Support 🐈‍⬛](SUPPORT.md)
 
-> **10.0 — Release Candidate.** Release packages have been prepared; final hardware testing is pending. No public download has been published yet.
+> **1.0.0 — Release Candidate.** Release packages have been prepared; final hardware testing is pending. No public download has been published yet.
 
 ## English
 
@@ -19,7 +19,9 @@ ALICE FIELD does not make music instead of you. It helps you make your own music
 - Native real-time synthesizer with expressive dual-stick performance.
 - 14 Harmonic Duo modes: bass, melody, chords, arpeggios, counterpoint and complementary musical parts.
 - Intelligent harmony, voice leading, algorithmic Musical DNA and independent sound and performance randomization.
-- 128 factory sounds and six original synthetic kicks in the prepared Public Edition.
+- 4,104 main sounds, 320 expansion patches, 2,280 core wavetables (54,720 frames), 1,587 WAV resources and 28 drum kits in the prepared Public Edition.
+- Universal Random with 19 contextual areas, Universe Random with five modes, 23 style profiles, FX Random Pro and Granular Random Pro with 11 modes.
+- Mutation Lab and Granular libraries with 512 newly synthesized samples each; separate randomization histories and global undo.
 - Wireless MIDI via ALICE LINK, retrospective MIDI capture and offline musical performance.
 - English and Russian interfaces.
 
@@ -39,19 +41,21 @@ The first public download will be provided through [GitHub Releases](https://git
 
 | File | Purpose |
 | --- | --- |
-| `ALICE_FIELD_10.0_FULL.zip` | First installation on a compatible Brick Pro microSD |
-| `ALICE_FIELD_10.0_UPDATE.zip` | Update an existing installation |
-| `ALICE_LINK_10.0_Windows_x64.zip` | Portable Windows MIDI companion |
-| `ALICE_LINK_10.0_macOS_ARM64.zip` | macOS MIDI companion |
+| `ALICE_FIELD_1.0_FULL.zip` | First installation on a compatible Brick Pro microSD (659.10 MB) |
+| `ALICE_FIELD_1.0_UPDATE.zip` | Update from the compatible previous full Public Edition (476.17 MB) |
+| `ALICE_LINK_1.0_Windows_x64.zip` | Portable Windows MIDI companion |
+| `ALICE_LINK_1.0_macOS_ARM64.zip` | macOS MIDI companion |
 | `ALICE_FIELD_GUIDE_EN.pdf` | English user guide |
 | `ALICE_FIELD_GUIDE_RU.pdf` | Russian user guide |
 | `SHA256SUMS.txt` | File integrity checks |
 
-The Public Edition excludes commercial sound libraries and the creator's personal MIDI collection. Source-code licensing and redistribution terms remain to be finalized before public distribution.
+The Public Edition excludes commercial sound libraries and the creator's personal MIDI collection. Source-code licensing, redistribution terms and rights to historical Mutation Lab components (including the Virtual Riot Variant adaptation) remain to be confirmed before public distribution.
 
 ### Support and credits
 
-Created by **UNBELIEVABLE** — concept, musical direction and product design. AI-assisted development with OpenAI ChatGPT and Codex.
+**UNBELIEVABLE** — Creator, Concept & Musical Direction.
+
+**RODNOY** — AI Development & Creative Engineering (ChatGPT & Codex).
 
 No mandatory accounts or subscriptions. Donations are optional. [Support ALICE FIELD — FEED THE CAT 🐈‍⬛](SUPPORT.md).
 
@@ -66,7 +70,9 @@ ALICE FIELD не пишет музыку вместо тебя. Он помог�
 - Автономный синтезатор с выразительным управлением двумя стиками.
 - 14 режимов Harmonic Duo: бас, мелодия, аккорды, арпеджио, контрапункт и согласованные музыкальные партии.
 - Гармоническая помощь, плавное голосоведение, алгоритмический Musical DNA и независимая рандомизация звука и исполнения.
-- 128 фабричных тембров и шесть оригинальных синтетических бочек в подготовленной Public Edition.
+- 4 104 основных тембра, 320 тембров расширений, 2 280 основных wavetable (54 720 кадров), 1 587 WAV-ресурсов и 28 наборов ударных в подготовленной Public Edition.
+- Universal Random: 19 контекстных областей, Universe Random: пять режимов, 23 стилевых профиля, FX Random Pro и Granular Random Pro с 11 режимами.
+- По 512 новых синтезированных сэмплов для Mutation Lab и Granular, раздельные истории рандомизации и глобальная отмена.
 - Беспроводной MIDI через ALICE LINK, ретроспективное сохранение MIDI и автономная игра без интернета.
 - Английский и русский языки интерфейса.
 
@@ -82,15 +88,17 @@ ALICE FIELD не пишет музыку вместо тебя. Он помог�
 
 ### Загрузка
 
-Версия 10.0 подготовлена в статусе Release Candidate. После проверки комплект из семи файлов, перечисленных выше, будет доступен в разделе [Releases](https://github.com/normative666/ALICE-FIELD/releases). Публичная загрузка пока недоступна.
+Версия 1.0.0 подготовлена в статусе Release Candidate. После проверки комплект из семи файлов, перечисленных выше, будет доступен в разделе [Releases](https://github.com/normative666/ALICE-FIELD/releases). Публичная загрузка пока недоступна.
 
-FULL предназначен для первой установки на карту с совместимой системной прошивкой. UPDATE — для обновления существующей установки.
+FULL (659,10 МБ) предназначен для первой установки на карту с совместимой системной прошивкой. UPDATE (476,17 МБ) — для обновления совместимой предыдущей полной Public Edition.
 
-Из Public Edition исключены коммерческие звуковые библиотеки и личная MIDI-коллекция автора. Условия распространения и лицензирования исходников будут определены до публичного выпуска.
+Из Public Edition исключены коммерческие звуковые библиотеки и личная MIDI-коллекция автора. До публичного выпуска необходимо подтвердить условия распространения, лицензирования исходников и права на исторические компоненты Mutation Lab, включая адаптацию Virtual Riot Variant.
 
 ### Авторы и поддержка
 
-**UNBELIEVABLE** — автор идеи, музыкального направления и дизайна продукта. Разработка при помощи OpenAI ChatGPT и Codex.
+**UNBELIEVABLE** — автор идеи и музыкального направления.
+
+**RODNOY** — разработка и творческая инженерия при помощи ИИ (ChatGPT & Codex).
 
 Без обязательных аккаунтов и подписок. Донаты добровольны. [Поддержать ALICE FIELD — FEED THE CAT 🐈‍⬛](SUPPORT.md).
 
